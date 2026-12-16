@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+I’m Lakshmipathy B, Co-Founder & CTO at Digirank in Bengaluru, India. I work on SEO, AI Search (GEO/AEO) and Local SEO for service businesses, and I’m a Google Street View Trusted Photographer.
+
+[Personal website](https://digirank.in/lakshmipathy-b/)
+
+
 <!--
 **lakshmipathyb-digirank/lakshmipathyb-digirank** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
